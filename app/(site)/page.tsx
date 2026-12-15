@@ -41,6 +41,26 @@ export default async function HomePage() {
 
       <Experience jobs={about.experience} className="home-sec home-sec--rule wrap-wide" />
 
+      <section className="home-sec home-sec--rule wrap-wide">
+        <div className="two-col">
+          <div className="label">(AI in my work)</div>
+          <div className="home-sec__body">
+            <p className="ai__lead">
+              AI is part of how I design now. It handles the busy work so I can spend more time on the decisions that
+              need a designer.
+            </p>
+            <ul className="ai__tools">
+              {AI_TOOLS.map((t) => (
+                <li key={t.name}>
+                  <h3>{t.name}</h3>
+                  <p>{t.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section id="work" className="home-sec home-sec--rule home-sec--works wrap-wide">
         <div className="two-col">
           <div className="label">
@@ -98,3 +118,18 @@ export default async function HomePage() {
     </>
   )
 }
+
+const AI_TOOLS = [
+  {
+    name: 'Claude',
+    text: 'My thinking partner. I use it to map out flows, tighten UX copy and turn designs into working prototypes in code.',
+  },
+  {
+    name: 'Midjourney',
+    text: 'For visuals I can’t shoot. I made the video content on the Aeon website with it, plus moodboards and concept art.',
+  },
+  {
+    name: 'ChatGPT',
+    text: 'Quick research and first drafts, so I can explore a few directions before I commit to one.',
+  },
+]
