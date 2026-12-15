@@ -126,7 +126,7 @@ const AI_TOOLS = [
   },
   {
     name: 'Midjourney',
-    text: 'For visuals I can’t shoot. I made the video content on the Aeon website with it, plus moodboards and concept art.',
+    text: 'For visuals I can’t shoot. I use it to create video content, realistic images and related concept art.',
   },
   {
     name: 'ChatGPT',

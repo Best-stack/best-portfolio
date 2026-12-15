@@ -475,7 +475,7 @@ html.menu-open { overflow: hidden; }
 .site-header .mm [aria-current='page'] { text-decoration: none; }
 
 /* ---------- AI tools ---------- */
-.ai__lead { margin: 0 0 40px; max-width: 30ch; font-size: clamp(28px, 3vw, 44px); font-weight: 600; line-height: 1.1; letter-spacing: -0.035em; }
+.ai__lead { margin: 0 0 40px; font-size: clamp(28px, 3vw, 44px); font-weight: 600; line-height: 1.1; letter-spacing: -0.035em; }
 .ai__tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .ai__tools li {
   display: flex; flex-direction: column; justify-content: space-between; gap: 48px; min-height: 280px; padding: 28px;
