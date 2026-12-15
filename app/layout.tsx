@@ -5,6 +5,13 @@ import './globals.css'
 export const metadata: Metadata = {
   title: { default: 'Best Omotayo — Product & Web Designer', template: '%s — Best Omotayo' },
   description: 'Best Omotayo is a product and web designer in Toronto designing intuitive, human-centric experiences.',
+  openGraph: {
+    type: 'website',
+    siteName: 'Best Omotayo',
+    title: 'Best Omotayo — Product & Web Designer',
+    description: 'Product and web designer in Toronto designing intuitive, human-centric experiences.',
+  },
+  twitter: { card: 'summary_large_image', title: 'Best Omotayo — Product & Web Designer' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -84,6 +84,13 @@ async function main() {
     console.log(`  • New cover on ${id}`)
   }
 
+  const RESUME = 'https://drive.google.com/file/d/117P93YeIig3keLMNDbX0TvvRtSd3W5pf/view?usp=sharing'
+  const cur = await client.fetch<{ resumeUrl?: string } | null>(`*[_id == "siteSettings"][0]{ resumeUrl }`)
+  if (cur?.resumeUrl !== RESUME) {
+    tx.patch('siteSettings', (p) => p.set({ resumeUrl: RESUME }))
+    console.log(`  • Resume link: ${cur?.resumeUrl} → ${RESUME}`)
+  }
+
   const home = await client.fetch<{ _id: string; heroRoles?: string[] } | null>(`*[defined(heroRoles)][0]{ _id, heroRoles }`)
   console.log(`  • Hero roles now: ${JSON.stringify(home?.heroRoles)}`)
   if (home?.heroRoles?.some((r) => /lead product/i.test(r)))
