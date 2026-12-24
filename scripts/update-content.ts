@@ -84,7 +84,7 @@ async function main() {
     console.log(`  • New cover on ${id}`)
   }
 
-  const RESUME = 'https://drive.google.com/file/d/1W1bi3Lm_R37OveKAKKC4-w-LuPeRSP8t/view?usp=sharing'
+  const RESUME = 'https://drive.google.com/file/d/1TEpO2hrVveknhRTMQhoCOW7BcHCBi5Gi/view?usp=sharing'
   const cur = await client.fetch<{ resumeUrl?: string } | null>(`*[_id == "siteSettings"][0]{ resumeUrl }`)
   if (cur?.resumeUrl !== RESUME) {
     tx.patch('siteSettings', (p) => p.set({ resumeUrl: RESUME }))
